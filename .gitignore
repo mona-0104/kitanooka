@@ -1,0 +1,14 @@
+.DS_Store
+**/.DS_Store
+
+# Local editor and environment files
+.idea/
+.vscode/
+*.log
+*.tmp
+*.swp
+
+# Local secrets
+.env
+.env.*
+!.env.example
